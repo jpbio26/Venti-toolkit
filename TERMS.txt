@@ -1,22 +1,25 @@
-VENTI TOOLKIT FREE - TERMS OF USE
-=================================
+VENTI TOOLKIT - TERMS OF USE
+============================
 
-Terms version 1.0
-They apply to VENTI Toolkit Free from the day you accept them.
+Terms version 2.0
+They apply from the day you accept them.
 
 These terms are between you and John Paul Bio ("we", "us"), the owner of VENTI Toolkit. They
-are about VENTI Toolkit Free: the program, its themes and its documents.
+are about the program, its themes and its documents.
 
 By pressing "I Agree", you accept these terms. If you do not accept them, press "Exit" and
-do not use VENTI Toolkit Free. If you are too young to make a contract where you live, a
-parent or guardian must accept them for you.
+do not use VENTI Toolkit. If you are too young to make a contract where you live, a parent
+or guardian must accept them for you.
 
 
 1. IT IS FREE
 -------------
-VENTI Toolkit Free costs nothing. There is no trial, no key and no time limit. You may use
-it on as many PCs and drives as you want, at home or for work. The menus you make are yours
-to use.
+VENTI Toolkit costs nothing. There is no trial, no key and no time limit. You may use it on
+as many PCs and drives as you want, at home or for work. The menus you make are yours to
+use.
+
+Paid work with it is allowed. For example, a technician may use VENTI Toolkit to repair PCs
+or to set up drives for customers, and ask for money for that work.
 
 
 2. SHARING
@@ -30,8 +33,9 @@ VENTI Toolkit that is on it.
 ----------------------
 You may not:
 
-  - sell or rent VENTI Toolkit Free, or ask for money to download it;
-  - share a changed version of it, or say that VENTI Toolkit is your own work;
+  - sell or rent VENTI Toolkit, or ask for money to download it;
+  - share its source code or a changed version of it, or say that VENTI Toolkit is your own
+    work;
   - remove the copyright notices or credits;
   - change, decompile or reverse engineer it, except where the law or the license of a
     third-party part gives you that right;
@@ -40,15 +44,16 @@ You may not:
 
 4. YOUR PRIVACY
 ---------------
-VENTI Toolkit Free has no ads and no tracking. Your designs, settings and ISO names stay on
-your PC or on your drive, and are never sent to us or to anyone else. That you accepted
-these terms, and the date, is also only kept on your PC.
+VENTI Toolkit has no ads and no tracking. Your designs, pictures, fonts, settings and ISO
+names stay on your PC or on your drive, and are never sent to us or to anyone else. That you
+accepted these terms, and the date, is also only kept on your PC.
 
 About once a week, VENTI Toolkit reads a small file with the number of the newest version
-from our website, so it can tell you if there is a new one. It does not download or install
-anything by itself. As with every internet connection, the website and the company that
-hosts it (Cloudflare) can see your IP address and that VENTI Toolkit asked. To turn this
-off, open Help and click "Check automatically". Everything else works without the internet.
+from our website, so it can tell you if there is a new one. Only if you press UPDATE NOW, it
+downloads that version from the same website and puts it in the place of this one. As with
+every internet connection, the website and the company that hosts it (Cloudflare) can see
+your IP address and that VENTI Toolkit asked. To turn this off, open Help and click "Check
+automatically". Everything else works without the internet.
 
 When you open a website from VENTI Toolkit, or write to us, the website or your email
 provider has its own privacy rules. We use what you write only to answer you.
@@ -64,19 +69,19 @@ Toolkit, and check that you chose the right drive.
 Ventoy2Disk is a separate program that is not part of VENTI Toolkit. It erases the whole
 drive when it installs Ventoy.
 
-You are responsible for the ISOs and systems on your drive and for having the licenses they
-need. VENTI Toolkit does not include any.
+You are responsible for the ISOs and systems on your drive, and for having the licenses that
+they and the fonts and pictures you add need. VENTI Toolkit does not include any ISO.
 
 
 6. NO WARRANTY
 --------------
-As far as the law allows, VENTI Toolkit Free is provided "as is". We do not promise that it
-has no errors, or that it works with every PC, drive, firmware, operating system or version
-of Ventoy. We also do not promise help or updates.
+As far as the law allows, VENTI Toolkit is provided "as is". We do not promise that it has
+no errors, or that it works with every PC, drive, firmware, operating system or version of
+Ventoy. We also do not promise help or updates.
 
 As far as the law allows, we are not liable for lost data, lost profit or other damage from
-the use of VENTI Toolkit Free. Some rights cannot be limited by an agreement. Nothing here
-limits those rights, or our liability for fraud, for damage done on purpose or for gross
+the use of VENTI Toolkit. Some rights cannot be limited by an agreement. Nothing here limits
+those rights, or our liability for fraud, for damage done on purpose or for gross
 negligence.
 
 
