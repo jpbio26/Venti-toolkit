@@ -1,4 +1,6 @@
-# VENTI Toolkit
+<p align="center"><img src="images/logo.svg" width="480" alt="VENTI logo"></p>
+
+<h1 align="center">VENTI Toolkit</h1>
 
 **A free Ventoy theme and boot menu editor for Windows.** Change the names, icons, themes, fonts and colors of your Ventoy boot menu in a window, see the result first, then install it on your USB drive.
 
