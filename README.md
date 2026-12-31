@@ -2,7 +2,7 @@
 
 **A free Ventoy theme and boot menu editor for Windows.** Change the names, icons, themes, fonts and colors of your Ventoy boot menu in a window, see the result first, then install it on your USB drive.
 
-**[Download](https://venti-web.johnpaulbio26.workers.dev/#download)** · [Website and demo video](https://venti-web.johnpaulbio26.workers.dev/) · [Documentation](https://venti-web.johnpaulbio26.workers.dev/docs/)
+**[Download VENTI Toolkit 1.0.3 (ZIP)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** · [Website and demo video](https://venti-web.johnpaulbio26.workers.dev/) · [Documentation](https://venti-web.johnpaulbio26.workers.dev/docs/)
 
 ![A Ventoy boot menu made with VENTI Toolkit, theme Original: Backup, Boot Repair, Diagnostics, Linux, Partition Tools and Windows](images/theme-original.png)
 
@@ -39,7 +39,7 @@ The finished menu starts in BIOS and UEFI.
 
 ## How to use it
 
-1. [Download the ZIP](https://venti-web.johnpaulbio26.workers.dev/#download) and extract it.
+1. [Download the ZIP](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip) and extract it.
 2. Open `VENTI.exe`. It finds your Ventoy drive and shows your menu.
 3. Change what you want and press **PREVIEW**.
 4. Press **INSTALL**.
