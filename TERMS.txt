@@ -1,7 +1,7 @@
 VENTI TOOLKIT - TERMS OF USE
 ============================
 
-Terms version 2.0
+Terms version 2.1
 They apply from the day you accept them.
 
 These terms are between you and John Paul Bio ("we", "us"), the owner of VENTI Toolkit. They
@@ -48,12 +48,18 @@ VENTI Toolkit has no ads and no tracking. Your designs, pictures, fonts, setting
 names stay on your PC or on your drive, and are never sent to us or to anyone else. That you
 accepted these terms, and the date, is also only kept on your PC.
 
-About once a week, VENTI Toolkit reads a small file with the number of the newest version
-from our website, so it can tell you if there is a new one. Only if you press UPDATE NOW, it
-downloads that version from the same website and puts it in the place of this one. As with
-every internet connection, the website and the company that hosts it (Cloudflare) can see
-your IP address and that VENTI Toolkit asked. To turn this off, open Help and click "Check
-automatically". Everything else works without the internet.
+About once a day, VENTI Toolkit reads a small file with the number of the newest version from
+our website, so it can keep itself up to date. If there is a newer version, and it carries
+our digital signature, VENTI Toolkit downloads it from the same website in the background and
+puts it in the place of this one the next time you close the program normally. It never
+restarts by itself and never changes the menu on your drive. You can also do it yourself at
+any time with "Check for a new version" and UPDATE NOW.
+
+What leaves your PC for this is only the request itself: as with every internet connection,
+the website and the company that hosts it (Cloudflare) can see your IP address and that VENTI
+Toolkit asked. No design, file, name or other personal information is sent. To turn the whole
+thing off, open Help and click "Update automatically"; then nothing is looked up or
+downloaded, and you decide when to update. Everything else works without the internet.
 
 When you open a website from VENTI Toolkit, or write to us, the website or your email
 provider has its own privacy rules. We use what you write only to answer you.
