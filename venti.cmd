@@ -2,11 +2,11 @@
 rem Opens VENTI Toolkit on Windows. The first time, it downloads the program from the Releases of this repository,
 rem checks its SHA-256, and keeps it in the folder "app" here. After that it opens at once, also without the internet.
 setlocal
-set "VVER=1.0.5"
+set "VVER=1.0.6"
 set "VFILE=venti-toolkit-%VVER%.zip"
 set "VURL=https://github.com/jpbio26/Venti-toolkit/releases/download/v%VVER%/%VFILE%"
-set "VSHA=b49d4898ddac9eea47a5821563f1e8e53227928e5cde1cf281125abf89689eba"
-set "VHOME=%~dp0app\%VVER%-2"
+set "VSHA=b03c770f5c9d4ed84c4694a3a7801fd1c22563db9a75aba9c8d3af616526af81"
+set "VHOME=%~dp0app\%VVER%"
 set "VEXE=%VHOME%\venti\VENTI.exe"
 if exist "%VEXE%" goto open
 echo Downloading VENTI Toolkit %VVER% for Windows, about 4 MB. This is only needed once.
