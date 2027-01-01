@@ -69,11 +69,13 @@ venti
 
 *The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, run the commands above again.*
 
-#### Installation in steps, without a terminal:
+#### Or download it, without a terminal:
+
+[![Download for Linux](images/download-linux.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download the Linux file of Ventoy from [ventoy.net](https://www.ventoy.net), open `VentoyGUI.x86_64`, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)**, right-click the file and choose **Extract Here**.
+3. **Download VENTI Toolkit** with the button above, right-click the file and choose **Extract Here**.
 4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
 5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
 6. Change what you want, and press **PREVIEW** to see it on the whole screen.
@@ -89,21 +91,15 @@ With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/do
 
 <details><summary><b>Windows</b></summary>
 
-#### Run these commands:
+[![Download for Windows](images/download-windows.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)
 
-```bat
-git clone "https://github.com/jpbio26/Venti-toolkit.git"
-cd Venti-toolkit
-.\venti
-```
+Extract the ZIP and open `VENTI.exe`. That is all: no setup and no commands.
 
-*The first time, `venti` downloads the program (4 MB), checks its SHA-256 and opens it. After that, double-click **venti.cmd** in the folder.*
-
-#### Installation in steps, without a terminal:
+#### Installation in steps:
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download Ventoy from [ventoy.net](https://www.ventoy.net), open **Ventoy2Disk**, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** and extract the ZIP. Do not run it from inside the ZIP.
+3. **Download VENTI Toolkit** with the button above and extract the ZIP. Do not run it from inside the ZIP.
 4. **Open `VENTI.exe`** with the drive plugged in. The first time, read and accept the terms. It finds your drive and shows your menu.
 5. Change what you want, and press **PREVIEW** to see it on the whole screen.
 6. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched.
@@ -113,6 +109,16 @@ cd Venti-toolkit
 If Windows shows "Windows protected your PC", see [Troubleshooting](https://venti-web.johnpaulbio26.workers.dev/docs/troubleshooting/).
 
 With pictures: [Install on Windows](https://venti-web.johnpaulbio26.workers.dev/docs/installation/)
+
+#### With git, if you prefer a terminal:
+
+```bat
+git clone "https://github.com/jpbio26/Venti-toolkit.git"
+cd Venti-toolkit
+.\venti
+```
+
+*The first time, `venti` downloads the program (4 MB), checks its SHA-256 and opens it. After that, double-click **venti.cmd** in the folder.*
 
 </details>
 
