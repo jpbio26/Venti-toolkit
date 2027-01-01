@@ -67,7 +67,9 @@ Then open it from any terminal:
 venti
 ```
 
-*The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, run the commands above again.*
+*The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, press **UPDATE NOW** in the program. If you have 1.0.7 or older, run the commands above once more.*
+
+**Where is it?** The command is `/usr/local/bin/venti`. The program is in `~/.local/share/venti-toolkit`, in your home folder, after you typed `venti` once. `.local` is a hidden folder: press **Ctrl+H** in your file manager to see it. [All places](https://venti-web.johnpaulbio26.workers.dev/docs/installation-linux/#where-the-files-are)
 
 #### Installation in steps, without a terminal:
 
@@ -137,6 +139,8 @@ Tested on Ubuntu 18.04 and 24.04. The others have what the program needs (glibc 
 sudo rm /usr/local/bin/venti
 rm -rf ~/.local/share/venti-toolkit
 ```
+
+This keeps your settings and a design you made without a drive. To delete them too: `rm -rf ~/.local/share/VENTI`
 
 </details>
 
