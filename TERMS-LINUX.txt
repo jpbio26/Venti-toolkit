@@ -1,7 +1,7 @@
 VENTI TOOLKIT - TERMS OF USE
 ============================
 
-Terms version 2.1
+Terms version 2.2
 They apply from the day you accept them.
 
 These terms are between you and John Paul Bio ("we", "us"), the owner of VENTI Toolkit. They
@@ -49,12 +49,14 @@ names stay on your PC or on your drive, and are never sent to us or to anyone el
 accepted these terms, and the date, is also only kept on your PC.
 
 About once a day, VENTI Toolkit for Linux reads a small file with the number of the newest
-version from our website. If there is a newer version, it tells you so. It does not download
-or replace anything by itself, and it never changes the menu on your drive.
+version from our website. If there is a newer version, it tells you so. Only when you press
+UPDATE NOW, it downloads that version from GitHub, checks our digital signature, puts it in
+the place of this one and starts again. It never changes the menu on your drive by itself.
 
 What leaves your PC for this is only the request itself: as with every internet connection,
 the website and the company that hosts it (Cloudflare) can see your IP address and that VENTI
-Toolkit asked. No design, file, name or other personal information is sent. To turn the whole
+Toolkit asked. When you press UPDATE NOW, GitHub can see the same. No design, file, name or
+other personal information is sent. To turn the whole
 thing off, open Help and click "Look for updates automatically"; then nothing is looked up
 until you click "Check for a new version". Everything else works without the internet.
 
