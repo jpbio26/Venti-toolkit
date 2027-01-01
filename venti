@@ -5,9 +5,9 @@ set -u
 version=1.0.5
 file=venti-toolkit-$version-linux.tar.gz
 url=https://github.com/jpbio26/Venti-toolkit/releases/download/v$version-linux/$file
-sha=1eafcb11673e508917c0c8b0a1c3cc548e25a35d234cb256716ce8c2a6dbd9ba
+sha=07f0376313474edc1afdd4a667ebbfec0d8045d01b91136973ef07380138a87f
 base="${XDG_DATA_HOME:-$HOME/.local/share}/venti-toolkit"
-home="$base/$version"
+home="$base/$version-2"        # 2: the second file with this number
 app="$home/venti/VENTI-Toolkit-x86_64.AppImage"
 new="$base/new.$$"
 
