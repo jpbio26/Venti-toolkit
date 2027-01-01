@@ -53,7 +53,7 @@ The finished menu starts in BIOS and UEFI.
 
 <details><summary><b>Linux</b></summary>
 
-#### Copypaste script:
+#### Run these commands:
 
 ```sh
 git clone "https://github.com/jpbio26/Venti-toolkit.git"
@@ -67,7 +67,7 @@ Then open it from any terminal:
 venti
 ```
 
-*The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, run the script above again.*
+*The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, run the commands above again.*
 
 #### Installation in steps, without a terminal:
 
@@ -89,7 +89,7 @@ With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/do
 
 <details><summary><b>Windows</b></summary>
 
-#### Copypaste script:
+#### Run these commands:
 
 ```bat
 git clone "https://github.com/jpbio26/Venti-toolkit.git"
