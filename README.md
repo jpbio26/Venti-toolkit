@@ -27,7 +27,7 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 - **Full screen preview** before anything is written to the drive.
 - **A way back.** The menu that was on the drive before is saved, and you can bring it back.
 - **Keeps itself up to date (Windows).** About once a day it looks for a new version. It tells you about it, or downloads it in the background and puts it in place the next time you close the program. It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu. The version for Linux never replaces itself.
-- **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows.
+- **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows: with an installer (**SAVE AS FILE**), or only the theme (**SAVE THEME ONLY**) for a program in Linux that loads themes for GRUB. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#dual-boot-with-linux-and-windows)
 
 ![The VENTI Toolkit window: the boot menu on the left, the settings of the selected folder on the right](images/editor.png)
 
