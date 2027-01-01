@@ -2,10 +2,10 @@
 # Opens VENTI Toolkit on Linux. The first time, it downloads the program from the Releases of this repository,
 # checks its SHA-256, and keeps it in ~/.local/share/venti-toolkit. After that it opens at once, also without the internet.
 set -u
-version=1.0.4
+version=1.0.5
 file=venti-toolkit-$version-linux.tar.gz
 url=https://github.com/jpbio26/Venti-toolkit/releases/download/v$version-linux/$file
-sha=c41ba8f4e845a816ddd80874f415de777df2fc8f3aec2b51cb951fdce3e19546
+sha=1eafcb11673e508917c0c8b0a1c3cc548e25a35d234cb256716ce8c2a6dbd9ba
 base="${XDG_DATA_HOME:-$HOME/.local/share}/venti-toolkit"
 home="$base/$version"
 app="$home/venti/VENTI-Toolkit-x86_64.AppImage"

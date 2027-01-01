@@ -9,7 +9,7 @@
 | Your PC | Download | Open |
 | --- | --- | --- |
 | **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.5 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.5/venti-toolkit-1.0.5.zip)** | `VENTI.exe` |
-| **Linux**, 64-bit | **[VENTI Toolkit 1.0.4 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
+| **Linux**, 64-bit | **[VENTI Toolkit 1.0.5 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.5-linux/venti-toolkit-1.0.5-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
 
 The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
 
@@ -71,7 +71,7 @@ venti
 
 #### Or download it, without a terminal:
 
-[![Download for Linux](images/download-linux.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)
+[![Download for Linux](images/download-linux.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.5-linux/venti-toolkit-1.0.5-linux.tar.gz)
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download the Linux file of Ventoy from [ventoy.net](https://www.ventoy.net), open `VentoyGUI.x86_64`, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
