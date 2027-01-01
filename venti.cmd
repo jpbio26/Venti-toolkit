@@ -5,8 +5,8 @@ setlocal
 set "VVER=1.0.6"
 set "VFILE=venti-toolkit-%VVER%.zip"
 set "VURL=https://github.com/jpbio26/Venti-toolkit/releases/download/v%VVER%/%VFILE%"
-set "VSHA=b03c770f5c9d4ed84c4694a3a7801fd1c22563db9a75aba9c8d3af616526af81"
-set "VHOME=%~dp0app\%VVER%"
+set "VSHA=a5e17edbb5a2e0950cc897ac11e0cedb8028310534ad56c26dee92700c017261"
+set "VHOME=%~dp0app\%VVER%-2"
 set "VEXE=%VHOME%\venti\VENTI.exe"
 if exist "%VEXE%" goto open
 echo Downloading VENTI Toolkit %VVER% for Windows, about 4 MB. This is only needed once.

@@ -166,6 +166,8 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. If there is a newer version with our digital signature, the Windows version can download it in the background. Only the request leaves your PC: the website and its host, Cloudflare, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
 
+**I have 1.0.6 already. Do I need the new file?** Only if you use the theme for GRUB on a dual boot PC: its `install.sh` is more reliable now. The number is the same, so the program does not tell you. Download it again, save the design again and run `sudo sh install.sh` again.
+
 **Can I import a GRUB theme?** Not in this version. You can use your own pictures, logo and fonts.
 
 **I have 4.4.1. Is 1.0.6 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
