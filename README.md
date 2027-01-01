@@ -8,7 +8,7 @@
 
 | Your PC | Download | Open |
 | --- | --- | --- |
-| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.3 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** | `VENTI.exe` |
+| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.5 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.5/venti-toolkit-1.0.5.zip)** | `VENTI.exe` |
 | **Linux**, 64-bit | **[VENTI Toolkit 1.0.4 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
 
 The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
@@ -23,7 +23,7 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 - **Eight whole themes:** Original, Modern, Breeze, Blue 2001, Classic 95, Neon, Arcade and Terminal. After that, change the fonts, icons, table and colors.
 - **Your logo, pictures and fonts.** Use your logo as the headline, a picture for the whole background, up to six more pictures, and your own TTF or OTF fonts.
 - **Drag it where you want it.** Move the headline, greeting, table and pictures with the mouse, and drag a corner to change the size. Lines show the middle and the distances.
-- **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon.
+- **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon. You can put a picture of yours in place of any of them.
 - **Full screen preview** before anything is written to the drive.
 - **A way back.** The menu that was on the drive before is saved, and you can bring it back.
 - **Keeps itself up to date (Windows).** About once a day it looks for a new version. It tells you about it, or downloads it in the background and puts it in place the next time you close the program. It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu. The version for Linux never replaces itself.
@@ -91,7 +91,7 @@ With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/do
 
 <details><summary><b>Windows</b></summary>
 
-[![Download for Windows](images/download-windows.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)
+[![Download for Windows](images/download-windows.svg)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.5/venti-toolkit-1.0.5.zip)
 
 Extract the ZIP and open `VENTI.exe`. That is all: no setup and no commands.
 
@@ -158,7 +158,7 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 ## Questions
 
-**Can I use the same USB drive on Windows and Linux?** Yes. Both programs open and change the same menu on the drive. One exception: your own pictures for included icons are new in 1.0.4, and 1.0.3 for Windows cannot open the settings of a drive that uses them.
+**Can I use the same USB drive on Windows and Linux?** Yes. Both programs open and change the same menu on the drive. Use 1.0.5 or newer on Windows: version 1.0.3 cannot open the settings of a drive that was saved with a newer version or on Linux. The drive still starts as before.
 
 **Nothing happens when I open the file on Linux.** Right-click it, choose **Properties** and allow it to run as a program. If a terminal says something about FUSE, start it with `./VENTI-Toolkit-x86_64.AppImage --appimage-extract-and-run`.
 
@@ -174,7 +174,7 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Can I import a GRUB theme?** Not in this version. You can use your own pictures, logo and fonts.
 
-**I have 4.4.1. Is 1.0.3 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
+**I have 4.4.1. Is 1.0.5 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
 
 More answers: [Frequently asked questions](https://venti-web.johnpaulbio26.workers.dev/docs/faq/)
 
