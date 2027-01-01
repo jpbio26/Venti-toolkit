@@ -8,8 +8,8 @@
 
 | Your PC | Download | Open |
 | --- | --- | --- |
-| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.6 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.6/venti-toolkit-1.0.6.zip)** | `VENTI.exe` |
-| **Linux**, 64-bit | **[VENTI Toolkit 1.0.6 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.6-linux/venti-toolkit-1.0.6-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
+| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.7 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.7/venti-toolkit-1.0.7.zip)** | `VENTI.exe` |
+| **Linux**, 64-bit | **[VENTI Toolkit 1.0.7 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.7-linux/venti-toolkit-1.0.7-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
 
 The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
 
@@ -27,7 +27,7 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 - **Full screen preview** before anything is written to the drive.
 - **A way back.** The menu that was on the drive before is saved, and you can bring it back.
 - **Keeps itself up to date (Windows).** About once a day it looks for a new version. It tells you about it, or downloads it in the background and puts it in place the next time you close the program. It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu. The version for Linux never replaces itself.
-- **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows: with an installer (**SAVE AS FILE**), or only the theme (**SAVE THEME ONLY**) for a program in Linux that loads themes for GRUB. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#dual-boot-with-linux-and-windows)
+- **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows: with an installer (**SAVE WITH INSTALLER**), or only the theme (**SAVE THEME ONLY**) for a program in Linux that loads themes for GRUB. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#dual-boot-with-linux-and-windows)
 
 ![The VENTI Toolkit window: the boot menu on the left, the settings of the selected folder on the right](images/editor.png)
 
@@ -73,7 +73,7 @@ venti
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. From the [download page of Ventoy](https://www.ventoy.net/en/download.html), get the file that ends in `linux.tar.gz`, extract it, open `VentoyGUI.x86_64` in it, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.6-linux/venti-toolkit-1.0.6-linux.tar.gz)**, right-click the file and choose **Extract Here**.
+3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.7-linux/venti-toolkit-1.0.7-linux.tar.gz)**, right-click the file and choose **Extract Here**.
 4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
 5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
 6. Change what you want, and press **PREVIEW** to see it on the whole screen.
@@ -93,7 +93,7 @@ With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/do
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. From the [download page of Ventoy](https://www.ventoy.net/en/download.html), get the file that ends in `windows.zip`, extract it, open **Ventoy2Disk** in it, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.6/venti-toolkit-1.0.6.zip)** and extract the ZIP. Do not run it from inside the ZIP.
+3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.7/venti-toolkit-1.0.7.zip)** and extract the ZIP. Do not run it from inside the ZIP.
 4. **Open `VENTI.exe`** with the drive plugged in. The first time, read and accept the terms. It finds your drive and shows your menu.
 5. Change what you want, and press **PREVIEW** to see it on the whole screen.
 6. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched.
@@ -166,11 +166,9 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. If there is a newer version with our digital signature, the Windows version can download it in the background. Only the request leaves your PC: the website and its host, Cloudflare, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
 
-**I have 1.0.6 already. Do I need the new file?** Only if you use the theme for GRUB on a dual boot PC: its `install.sh` is more reliable now. The number is the same, so the program does not tell you. Download it again, save the design again and run `sudo sh install.sh` again.
-
 **Can I import a GRUB theme?** Not in this version. You can use your own pictures, logo and fonts.
 
-**I have 4.4.1. Is 1.0.6 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
+**I have 4.4.1. Is 1.0.7 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
 
 More answers: [Frequently asked questions](https://venti-web.johnpaulbio26.workers.dev/docs/faq/)
 
