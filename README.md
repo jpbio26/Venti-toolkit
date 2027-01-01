@@ -2,9 +2,53 @@
 
 <h1 align="center">VENTI Toolkit</h1>
 
-**A free Ventoy theme and boot menu editor for Windows.** Change the names, icons, themes, fonts and colors of your Ventoy boot menu in a window, see the result first, then install it on your USB drive.
+**A free Ventoy theme and boot menu editor for Windows and Linux.** Change the names, icons, themes, fonts and colors of your Ventoy boot menu in a window, see the result first, then install it on your USB drive.
 
-**[Download VENTI Toolkit 1.0.3 (ZIP)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** · [Website and demo video](https://venti-web.johnpaulbio26.workers.dev/) · [Documentation](https://venti-web.johnpaulbio26.workers.dev/docs/)
+## Download
+
+| Your PC | Download | Open |
+| --- | --- | --- |
+| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.0.3 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** | `VENTI.exe` |
+| **Linux**, 64-bit | **[VENTI Toolkit 1.0.4 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
+
+The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
+
+<details>
+<summary><b>With git clone</b></summary>
+
+Linux:
+
+```sh
+git clone https://github.com/jpbio26/Venti-toolkit.git
+cd Venti-toolkit
+./venti
+```
+
+After that first time, this is enough in any terminal, in any folder:
+
+```sh
+venti
+```
+
+If the terminal does not know the command yet, log out of Linux and in again once. Keep the folder `Venti-toolkit`, because the program is in it.
+
+You can also open **venti** from the file manager. On Ubuntu, right-click it and choose **Run as a Program**, because a double-click there can open it as a text.
+
+Windows:
+
+```bat
+git clone https://github.com/jpbio26/Venti-toolkit.git
+cd Venti-toolkit
+.\venti
+```
+
+Or double-click **venti.cmd** in the folder.
+
+The first time, **venti** downloads the program for your system, checks its SHA-256 and opens it. After that it opens at once, also without the internet.
+
+</details>
+
+[Website and demo video](https://venti-web.johnpaulbio26.workers.dev/) · [Documentation](https://venti-web.johnpaulbio26.workers.dev/docs/)
 
 ![A Ventoy boot menu made with VENTI Toolkit, theme Original: Backup, Boot Repair, Diagnostics, Linux, Partition Tools and Windows](images/theme-original.png)
 
@@ -17,7 +61,7 @@
 - **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon.
 - **Full screen preview** before anything is written to the drive.
 - **A way back.** The menu that was on the drive before is saved, and you can bring it back.
-- **Keeps itself up to date.** About once a day it looks for a new version. It tells you about it, or downloads it in the background and puts it in place the next time you close the program. It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu.
+- **Keeps itself up to date (Windows).** About once a day it looks for a new version. It tells you about it, or downloads it in the background and puts it in place the next time you close the program. It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu. The version for Linux never replaces itself.
 - **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows.
 
 ![The VENTI Toolkit window: the boot menu on the left, the settings of the selected folder on the right](images/editor.png)
@@ -34,31 +78,65 @@
 ## What you need
 
 - Windows 7, 8, 10 or 11. Windows 7 needs .NET Framework 4 or newer.
+- Or a 64-bit Linux PC (x86_64) with a desktop, from about 2020 or newer, for example Ubuntu or Linux Mint. Nothing has to be installed.
 - A USB drive prepared with [Ventoy](https://www.ventoy.net), a separate free program.
 - Your own ISO files. None are included.
 
 The finished menu starts in BIOS and UEFI.
 
-## How to use it
+## Install on Windows, step by step
 
-1. [Download the ZIP](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip) and extract it.
-2. Open `VENTI.exe`. It finds your Ventoy drive and shows your menu.
-3. Change what you want and press **PREVIEW**.
-4. Press **INSTALL**.
+1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download Ventoy from [ventoy.net](https://www.ventoy.net), open **Ventoy2Disk**, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
+2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
+3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.3/venti-toolkit-1.0.3.zip)** and extract the ZIP. Do not run it from inside the ZIP.
+4. **Open `VENTI.exe`** with the drive plugged in. The first time, read and accept the terms. It finds your drive and shows your menu.
+5. Change what you want, and press **PREVIEW** to see it on the whole screen.
+6. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched.
+7. Press **EJECT** and wait for "You can unplug the drive now".
+8. **Start a PC from the drive.** Plug it in, turn the PC on and open its boot menu (often F12, F11, F9, F8 or Esc), then choose the USB drive.
 
-Step by step, with pictures: [Installation guide](https://venti-web.johnpaulbio26.workers.dev/docs/installation/). To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to customize the Ventoy boot menu](https://venti-web.johnpaulbio26.workers.dev/docs/customize-ventoy-boot-menu/).
+If Windows shows "Windows protected your PC", see [Troubleshooting](https://venti-web.johnpaulbio26.workers.dev/docs/troubleshooting/).
+
+With pictures: [Installation guide](https://venti-web.johnpaulbio26.workers.dev/docs/installation/)
+
+## Install on Linux, step by step
+
+1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download the Linux file of Ventoy from [ventoy.net](https://www.ventoy.net), open `VentoyGUI.x86_64`, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
+2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
+3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)**, right-click the file and choose **Extract Here**.
+4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
+5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
+6. Change what you want, and press **PREVIEW** to see it on the whole screen.
+7. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched, and no password is asked.
+8. Press **EJECT** and wait for "You can unplug the drive now".
+9. **Start a PC from the drive.** Plug it in, turn the PC on and open its boot menu (often F12, F11, F9, F8 or Esc), then choose the USB drive.
+
+Or start it in a terminal, in the folder of the download:
+
+```sh
+tar -xzf venti-toolkit-1.0.4-linux.tar.gz
+./venti/VENTI-Toolkit-x86_64.AppImage
+```
+
+![VENTI Toolkit on Linux with a new drive: the menu on the left, INSTALL at the top right](images/editor-linux.png)
+
+To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to customize the Ventoy boot menu](https://venti-web.johnpaulbio26.workers.dev/docs/customize-ventoy-boot-menu/).
 
 ## Questions
+
+**Can I use the same USB drive on Windows and Linux?** Yes. Both programs open and change the same menu on the drive. One exception: your own pictures for included icons are new in 1.0.4, and 1.0.3 for Windows cannot open the settings of a drive that uses them.
+
+**Nothing happens when I open the file on Linux.** Right-click it, choose **Properties** and allow it to run as a program. If a terminal says something about FUSE, start it with `./VENTI-Toolkit-x86_64.AppImage --appimage-extract-and-run`.
 
 **Is it safe for my ISO files?** It is designed not to delete, move or rename any ISO or folder. Keep a backup of important files, as with any program that writes to a drive.
 
 **Why does Windows show a warning?** `VENTI.exe` has no paid signature, so Windows does not know it. Download it only from the website above or from the [Releases](https://github.com/jpbio26/Venti-toolkit/releases) of this repository, and compare the SHA-256 shown there with your copy.
 
-**Is it open source?** No. It is free to use, and this repository has only information and pictures. You may share the complete ZIP without changes and without asking for money. You may not sell it, or share its source code or a changed version. See [TERMS.txt](TERMS.txt).
+**Is it open source?** No. It is free to use, and this repository has only information and pictures. You may share the complete download without changes and without asking for money. You may not sell it, or share its source code or a changed version. See [TERMS.txt](TERMS.txt) for Windows and [TERMS-LINUX.txt](TERMS-LINUX.txt) for Linux.
 
 **Can I use it for paid work?** Yes. For example, a technician may use it to set up drives or repair PCs for customers. Only selling VENTI Toolkit itself is not allowed.
 
-**Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. If there is a newer version with our digital signature, it can download it in the background. Only the request leaves your PC: the website and its host, Cloudflare, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**.
+**Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. If there is a newer version with our digital signature, the Windows version can download it in the background. Only the request leaves your PC: the website and its host, Cloudflare, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
 
 **Can I import a GRUB theme?** Not in this version. You can use your own pictures, logo and fonts.
 
@@ -68,7 +146,7 @@ More answers: [Frequently asked questions](https://venti-web.johnpaulbio26.worke
 
 ## Found a problem?
 
-Open an issue here. Please write your Windows version, your Ventoy version and what you see on the screen.
+Open an issue here. Please write your Windows or Linux version, your Ventoy version and what you see on the screen.
 
 ## Credits
 

@@ -1,0 +1,51 @@
+#!/bin/sh
+# Opens VENTI Toolkit on Linux. The first time, it downloads the program from the Releases of this repository,
+# checks its SHA-256, and keeps it in the folder "app" here. After that it opens at once, also without the internet.
+set -u
+version=1.0.4
+file=venti-toolkit-$version-linux.tar.gz
+url=https://github.com/jpbio26/Venti-toolkit/releases/download/v$version-linux/$file
+sha=c41ba8f4e845a816ddd80874f415de777df2fc8f3aec2b51cb951fdce3e19546
+here=$(dirname "$(readlink -f "$0")")
+home="$here/app/$version"
+app="$home/venti/VENTI-Toolkit-x86_64.AppImage"
+new="$here/app/new.$$"
+
+# A small window when it was not started in a terminal and the desktop has zenity.
+window() { [ ! -t 1 ] && [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && command -v zenity >/dev/null; }
+stop() { rm -rf "$new"; echo "$1" >&2; if window; then zenity --error --title="VENTI Toolkit" --text="$1" 2>/dev/null; fi; exit 1; }
+get() {
+  if command -v curl >/dev/null; then
+    if [ -t 2 ]; then curl -fL --progress-bar -o "$new/$file" "$url"; else curl -fsSL -o "$new/$file" "$url"; fi
+  else wget -q -O "$new/$file" "$url"; fi
+}
+
+if [ ! -x "$app" ]; then
+  [ "$(uname -s) $(uname -m)" = "Linux x86_64" ] || stop "This needs a 64-bit Linux PC (x86_64). On Windows, open venti.cmd."
+  command -v curl >/dev/null || command -v wget >/dev/null || stop "Please install curl or wget first."
+  mkdir -p "$new" || stop "This folder cannot be written to: $here"
+  trap 'rm -rf "$new"' EXIT
+  trap 'exit 1' INT TERM HUP
+  echo "Downloading VENTI Toolkit $version for Linux, about 27 MB. This is only needed once."
+  if window; then
+    { get; echo $? > "$new/result"; } | zenity --progress --pulsate --auto-close --no-cancel --title="VENTI Toolkit" --text="Downloading VENTI Toolkit $version, about 27 MB.\nThis is only needed once." 2>/dev/null
+    [ "$(cat "$new/result" 2>/dev/null)" = 0 ] || stop "The download did not work. Please check the internet and try again."
+  else
+    get || stop "The download did not work. Please check the internet and try again."
+  fi
+  echo "$sha  $new/$file" | sha256sum -c - >/dev/null 2>&1 || stop "The download is damaged or was changed, so it was deleted. Please try again."
+  tar -xzf "$new/$file" -C "$new" && rm "$new/$file" && rm -rf "$home" "$new/result" && mv "$new" "$home" || stop "The download could not be extracted here: $here"
+  trap - EXIT
+fi
+
+# Makes "venti" a command for this user. A command with that name that already works is left alone.
+bin="$HOME/.local/bin"
+if [ ! -e "$bin/venti" ] && mkdir -p "$bin" 2>/dev/null && ln -sfn "$here/venti" "$bin/venti" 2>/dev/null; then
+  case ":$PATH:" in
+    *":$bin:"*) echo "From now on, type venti in any terminal to open it." ;;
+    *) echo "After you log out and in again, type venti in any terminal to open it." ;;
+  esac
+fi
+
+command -v fusermount >/dev/null || command -v fusermount3 >/dev/null || set -- --appimage-extract-and-run "$@"
+exec "$app" "$@"
