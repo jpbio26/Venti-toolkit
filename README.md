@@ -13,41 +13,6 @@
 
 The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
 
-<details>
-<summary><b>With git clone</b></summary>
-
-Linux:
-
-```sh
-git clone https://github.com/jpbio26/Venti-toolkit.git
-cd Venti-toolkit
-./venti
-```
-
-After that first time, this is enough in any terminal, in any folder:
-
-```sh
-venti
-```
-
-If the terminal does not know the command yet, log out of Linux and in again once. Keep the folder `Venti-toolkit`, because the program is in it.
-
-You can also open **venti** from the file manager. On Ubuntu, right-click it and choose **Run as a Program**, because a double-click there can open it as a text.
-
-Windows:
-
-```bat
-git clone https://github.com/jpbio26/Venti-toolkit.git
-cd Venti-toolkit
-.\venti
-```
-
-Or double-click **venti.cmd** in the folder.
-
-The first time, **venti** downloads the program for your system, checks its SHA-256 and opens it. After that it opens at once, also without the internet.
-
-</details>
-
 [Website and demo video](https://venti-web.johnpaulbio26.workers.dev/) · [Documentation](https://venti-web.johnpaulbio26.workers.dev/docs/)
 
 ![A Ventoy boot menu made with VENTI Toolkit, theme Original: Backup, Boot Repair, Diagnostics, Linux, Partition Tools and Windows](images/theme-original.png)
@@ -78,13 +43,63 @@ The first time, **venti** downloads the program for your system, checks its SHA-
 ## What you need
 
 - Windows 7, 8, 10 or 11. Windows 7 needs .NET Framework 4 or newer.
-- Or a 64-bit Linux PC (x86_64) with a desktop, from about 2020 or newer, for example Ubuntu or Linux Mint. Nothing has to be installed.
+- Or a 64-bit Linux PC (x86_64) with a desktop, from 2018 or newer: see [which Linux](#which-linux).
 - A USB drive prepared with [Ventoy](https://www.ventoy.net), a separate free program.
 - Your own ISO files. None are included.
 
 The finished menu starts in BIOS and UEFI.
 
-## Install on Windows, step by step
+## Install
+
+<details><summary><b>Linux</b></summary>
+
+#### Copypaste script:
+
+```sh
+git clone "https://github.com/jpbio26/Venti-toolkit.git"
+sudo cp Venti-toolkit/venti /usr/local/bin
+rm -rf Venti-toolkit
+```
+
+Then open it from any terminal:
+
+```sh
+venti
+```
+
+*The first time, `venti` downloads the program (27 MB), checks its SHA-256 and opens it. After that it opens at once, also without the internet. For a newer version, run the script above again.*
+
+#### Installation in steps, without a terminal:
+
+1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download the Linux file of Ventoy from [ventoy.net](https://www.ventoy.net), open `VentoyGUI.x86_64`, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
+2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
+3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)**, right-click the file and choose **Extract Here**.
+4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
+5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
+6. Change what you want, and press **PREVIEW** to see it on the whole screen.
+7. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched, and no password is asked.
+8. Press **EJECT** and wait for "You can unplug the drive now".
+9. **Start a PC from the drive.** Plug it in, turn the PC on and open its boot menu (often F12, F11, F9, F8 or Esc), then choose the USB drive.
+
+![VENTI Toolkit on Linux with a new drive: the menu on the left, INSTALL at the top right](images/editor-linux.png)
+
+With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/docs/installation-linux/)
+
+</details>
+
+<details><summary><b>Windows</b></summary>
+
+#### Copypaste script:
+
+```bat
+git clone "https://github.com/jpbio26/Venti-toolkit.git"
+cd Venti-toolkit
+.\venti
+```
+
+*The first time, `venti` downloads the program (4 MB), checks its SHA-256 and opens it. After that, double-click **venti.cmd** in the folder.*
+
+#### Installation in steps, without a terminal:
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download Ventoy from [ventoy.net](https://www.ventoy.net), open **Ventoy2Disk**, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
@@ -97,28 +112,41 @@ The finished menu starts in BIOS and UEFI.
 
 If Windows shows "Windows protected your PC", see [Troubleshooting](https://venti-web.johnpaulbio26.workers.dev/docs/troubleshooting/).
 
-With pictures: [Installation guide](https://venti-web.johnpaulbio26.workers.dev/docs/installation/)
+With pictures: [Install on Windows](https://venti-web.johnpaulbio26.workers.dev/docs/installation/)
 
-## Install on Linux, step by step
+</details>
 
-1. **Prepare the drive.** Skip this if it already starts with Ventoy. Download the Linux file of Ventoy from [ventoy.net](https://www.ventoy.net), open `VentoyGUI.x86_64`, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
-2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.0.4-linux/venti-toolkit-1.0.4-linux.tar.gz)**, right-click the file and choose **Extract Here**.
-4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
-5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
-6. Change what you want, and press **PREVIEW** to see it on the whole screen.
-7. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched, and no password is asked.
-8. Press **EJECT** and wait for "You can unplug the drive now".
-9. **Start a PC from the drive.** Plug it in, turn the PC on and open its boot menu (often F12, F11, F9, F8 or Esc), then choose the USB drive.
+### Which Linux
 
-Or start it in a terminal, in the folder of the download:
+| Linux | Oldest version |
+| --- | --- |
+| Ubuntu | 18.04 |
+| Linux Mint | 19 |
+| Debian | 10 |
+| Fedora | 28 |
+| openSUSE Leap | 15.3 |
+| Arch, Manjaro | up to date |
+
+Tested on Ubuntu 18.04 and 24.04. The others have what the program needs (glibc 2.27 or newer), so they should work too, but they are not tested yet. It does not run on ARM (for example a Raspberry Pi), on 32-bit systems or on Alpine.
+
+## Uninstall
+
+<details><summary><b>Linux</b></summary>
 
 ```sh
-tar -xzf venti-toolkit-1.0.4-linux.tar.gz
-./venti/VENTI-Toolkit-x86_64.AppImage
+sudo rm /usr/local/bin/venti
+rm -rf ~/.local/share/venti-toolkit
 ```
 
-![VENTI Toolkit on Linux with a new drive: the menu on the left, INSTALL at the top right](images/editor-linux.png)
+</details>
+
+<details><summary><b>Windows</b></summary>
+
+Delete the folder with `VENTI.exe`, or the folder `Venti-toolkit`.
+
+</details>
+
+The menu on your USB drive stays. To remove it, open **Drive** in VENTI Toolkit first and press **BRING BACK THE PREVIOUS MENU**.
 
 To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to customize the Ventoy boot menu](https://venti-web.johnpaulbio26.workers.dev/docs/customize-ventoy-boot-menu/).
 
@@ -132,7 +160,7 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Why does Windows show a warning?** `VENTI.exe` has no paid signature, so Windows does not know it. Download it only from the website above or from the [Releases](https://github.com/jpbio26/Venti-toolkit/releases) of this repository, and compare the SHA-256 shown there with your copy.
 
-**Is it open source?** No. It is free to use, and this repository has only information and pictures. You may share the complete download without changes and without asking for money. You may not sell it, or share its source code or a changed version. See [TERMS.txt](TERMS.txt) for Windows and [TERMS-LINUX.txt](TERMS-LINUX.txt) for Linux.
+**Is it open source?** No. It is free to use, and this repository has only information, pictures and the small scripts that download the program. You may share the complete download without changes and without asking for money. You may not sell it, or share its source code or a changed version. See [TERMS.txt](TERMS.txt) for Windows and [TERMS-LINUX.txt](TERMS-LINUX.txt) for Linux.
 
 **Can I use it for paid work?** Yes. For example, a technician may use it to set up drives or repair PCs for customers. Only selling VENTI Toolkit itself is not allowed.
 
