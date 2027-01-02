@@ -22,6 +22,8 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 - **Edit what you see.** Click a folder or ISO in the menu and change its name, description or icon. The files on the drive keep their own names.
 - **Eight whole themes:** Original, Modern, Breeze, Blue 2001, Classic 95, Neon, Arcade and Terminal. After that, change the fonts, icons, table and colors.
 - **Import a theme.** Open a theme that was saved with VENTI Toolkit 1.0.9 or newer, from you or from somebody else, and change it as you like. You choose if you want its headline, greeting and logo, or keep yours. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#import-a-theme)
+- **Share your theme.** **SHARE THEME** makes a file and a picture to give to others, without the names of your ISOs. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#share-your-theme)
+- **No USB drive at hand?** Make a theme for it with an example menu, and import it when you have the drive. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#make-a-theme-without-a-usb-drive)
 - **Your logo, pictures and fonts.** Use your logo as the headline, a picture for the whole background, up to six more pictures, and your own TTF or OTF fonts.
 - **Drag it where you want it.** Move the headline, greeting, table and pictures with the mouse, and drag a corner to change the size. Lines show the middle and the distances.
 - **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon. You can put a picture of yours in place of any of them.
