@@ -2,6 +2,15 @@
 
 All versions of VENTI Toolkit, newest first. The rules for the numbers are in `VERSIONING.md`. Dates are in UTC.
 
+## 1.2.1 - 2027-01-02
+
+Type: PATCH
+
+### Improved
+
+- In a design for GRUB, the page Item shows the list of systems when no system is selected. Select one, and you see only its label and its icon. ALL SYSTEMS brings the list back, and so does Esc or a second click on the selected system.
+- In a design without a drive, you choose the icon right on the page Item: click a system, then a style for only this icon, or your own picture. Before, CHANGE opened a page that was almost empty, and the styles were only in Icons.
+
 ## 1.2.0 - 2027-01-02
 
 Type: MINOR
