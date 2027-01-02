@@ -2,6 +2,15 @@
 
 All versions of VENTI Toolkit, newest first. The rules for the numbers are in `VERSIONING.md`. Dates are in UTC.
 
+## 1.1.2 - 2027-01-02
+
+Type: PATCH
+
+### Fixed
+
+- A folder in which nothing can be started is no longer in the list of VENTI Toolkit, the same as in the boot menu of Ventoy: a folder with only files smaller than 32 KB, or with .wim or .vhd files without their extra file from ventoy.net. Drive, GOOD TO KNOW, says which folders these are.
+- "Update automatically" in Help (on Linux "Look for updates automatically"): when you turn it off and on again, it looks for a new version right away and says what it found. Before, it did nothing until the next day.
+
 ## 1.1.1 - 2027-01-02
 
 Type: PATCH
