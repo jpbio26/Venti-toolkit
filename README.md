@@ -21,6 +21,7 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 
 - **Edit what you see.** Click a folder or ISO in the menu and change its name, description or icon. The files on the drive keep their own names.
 - **Eight whole themes:** Original, Modern, Breeze, Blue 2001, Classic 95, Neon, Arcade and Terminal. After that, change the fonts, icons, table and colors.
+- **Import a theme.** Open a theme that was saved with VENTI Toolkit 1.0.9 or newer, from you or from somebody else, and change it as you like. You choose if you want its headline, greeting and logo, or keep yours. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#import-a-theme)
 - **Your logo, pictures and fonts.** Use your logo as the headline, a picture for the whole background, up to six more pictures, and your own TTF or OTF fonts.
 - **Drag it where you want it.** Move the headline, greeting, table and pictures with the mouse, and drag a corner to change the size. Lines show the middle and the distances.
 - **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon. You can put a picture of yours in place of any of them.
@@ -170,7 +171,7 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. A newer version is downloaded when you press **UPDATE NOW**, and only used if it has our digital signature. Only the requests leave your PC: the website and its host, Cloudflare, and for the download on Linux GitHub, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
 
-**Can I import a GRUB theme?** Not in this version. You can use your own pictures, logo and fonts.
+**Can I import a GRUB theme?** Only one that was saved with VENTI Toolkit 1.0.9 or newer: open **Themes** and press **IMPORT A THEME**. Files from 1.0.8 or older and other GRUB themes cannot be imported.
 
 **I have 4.4.1. Is 1.0.8 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
 
