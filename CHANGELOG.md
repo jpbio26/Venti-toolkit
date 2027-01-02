@@ -2,6 +2,15 @@
 
 All versions of VENTI Toolkit, newest first. The rules for the numbers are in `VERSIONING.md`. Dates are in UTC.
 
+## 1.1.1 - 2027-01-02
+
+Type: PATCH
+
+### Improved
+
+- If an ISO is not recognized, the page Item says so and tells you to press CHANGE to choose an icon. In the boot menu it keeps the icon of a disc.
+- Help explains what the icons mean, and why an item has its icon.
+
 ## 1.1.0 - 2027-01-02
 
 Type: MINOR
