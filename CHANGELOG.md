@@ -2,6 +2,14 @@
 
 All versions of VENTI Toolkit, newest first. The rules for the numbers are in `VERSIONING.md`. Dates are in UTC.
 
+## 1.2.0 - 2027-01-02
+
+Type: MINOR
+
+### New
+
+- Release notes in the program: before an update you see what is new, and once more after it. To read them again, open Help, then Release notes.
+
 ## 1.1.2 - 2027-01-02
 
 Type: PATCH

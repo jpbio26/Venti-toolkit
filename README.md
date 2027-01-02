@@ -8,8 +8,8 @@
 
 | Your PC | Download | Open |
 | --- | --- | --- |
-| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.1.2 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.1.2/venti-toolkit-1.1.2.zip)** | `VENTI.exe` |
-| **Linux**, 64-bit | **[VENTI Toolkit 1.1.2 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.1.2-linux/venti-toolkit-1.1.2-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
+| **Windows** 7, 8, 10, 11 | **[VENTI Toolkit 1.2.0 for Windows (ZIP, 4 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.2.0/venti-toolkit-1.2.0.zip)** | `VENTI.exe` |
+| **Linux**, 64-bit | **[VENTI Toolkit 1.2.0 for Linux (TAR.GZ, 27 MB)](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.2.0-linux/venti-toolkit-1.2.0-linux.tar.gz)** | `VENTI-Toolkit-x86_64.AppImage` |
 
 The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-toolkit/issues) if something does not work on your PC.
 
@@ -29,7 +29,7 @@ The version for Linux is new. Please [tell us](https://github.com/jpbio26/Venti-
 - **Icons by itself.** Windows, Linux systems and tools are recognized and get a matching icon. [What the icons mean](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#what-the-icons-mean) You can put a picture of yours in place of any of them.
 - **Full screen preview** before anything is written to the drive.
 - **A way back.** The menu that was on the drive before is saved, and you can bring it back.
-- **Updates with one button.** About once a day it looks for a new version and tells you about it. Press **UPDATE NOW**, and it downloads the new version, checks it, takes the place of the old one and starts again, on Windows and on Linux (from 1.0.8). It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu.
+- **Updates with one button.** About once a day it looks for a new version and tells you about it, also what is new in it. Press **UPDATE NOW**, and it downloads the new version, checks it, takes the place of the old one and starts again, on Windows and on Linux (from 1.0.8). It never changes the menu on your drive by itself, and you can turn it off in the **Help** menu.
 - **Dual boot too.** Save a design as a GRUB theme for a PC with Linux and Windows: with an installer (**SAVE WITH INSTALLER**) that can also give each system [your own name](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#your-own-names-for-the-systems), or only the theme (**SAVE THEME ONLY**) for a program in Linux that loads themes for GRUB. [How to do it](https://venti-web.johnpaulbio26.workers.dev/docs/user-guide/#dual-boot-with-linux-and-windows)
 
 ![The VENTI Toolkit window: the boot menu on the left, the settings of the selected folder on the right](images/editor.png)
@@ -78,7 +78,7 @@ venti
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. From the [download page of Ventoy](https://www.ventoy.net/en/download.html), get the file that ends in `linux.tar.gz`, extract it, open `VentoyGUI.x86_64` in it, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.1.2-linux/venti-toolkit-1.1.2-linux.tar.gz)**, right-click the file and choose **Extract Here**.
+3. **[Download VENTI Toolkit for Linux](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.2.0-linux/venti-toolkit-1.2.0-linux.tar.gz)**, right-click the file and choose **Extract Here**.
 4. **Open the drive once in your file manager.** Linux shows a drive to programs only after that.
 5. **Double-click `VENTI-Toolkit-x86_64.AppImage`** in the folder `venti`. The first time, read and accept the terms. It finds your drive and shows your menu.
 6. Change what you want, and press **PREVIEW** to see it on the whole screen.
@@ -98,7 +98,7 @@ With pictures: [Install on Linux](https://venti-web.johnpaulbio26.workers.dev/do
 
 1. **Prepare the drive.** Skip this if it already starts with Ventoy. From the [download page of Ventoy](https://www.ventoy.net/en/download.html), get the file that ends in `windows.zip`, extract it, open **Ventoy2Disk** in it, choose your USB drive and press **Install**. **This erases everything on the drive**, so copy your files somewhere else first.
 2. **Copy your ISO files** to the drive. Folders look best, for example `Linux`, `Windows` and `Backup`.
-3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.1.2/venti-toolkit-1.1.2.zip)** and extract the ZIP. Do not run it from inside the ZIP.
+3. **[Download VENTI Toolkit for Windows](https://github.com/jpbio26/Venti-toolkit/releases/download/v1.2.0/venti-toolkit-1.2.0.zip)** and extract the ZIP. Do not run it from inside the ZIP.
 4. **Open `VENTI.exe`** with the drive plugged in. The first time, read and accept the terms. It finds your drive and shows your menu.
 5. Change what you want, and press **PREVIEW** to see it on the whole screen.
 6. Press **INSTALL**, and **INSTALL** again when it asks. Your ISOs are not touched.
@@ -171,11 +171,11 @@ To compare it with VentoyPlugson and with editing `ventoy.json` by hand: [How to
 
 **Can I use it for paid work?** Yes. For example, a technician may use it to set up drives or repair PCs for customers. Only selling VENTI Toolkit itself is not allowed.
 
-**Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. A newer version is downloaded when you press **UPDATE NOW**, and only used if it has our digital signature. Only the requests leave your PC: the website and its host, Cloudflare, and for the download on Linux GitHub, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
+**Does it send my data?** No ads and no tracking. About once a day it reads a small file with the newest version from the website. The release notes are read when you open the window of the update. A newer version is downloaded when you press **UPDATE NOW**, and only used if it has our digital signature. Only the requests leave your PC: the website and its host, Cloudflare, and for the download on Linux GitHub, can see your IP address, but no design, file or ISO name is sent. To turn the whole thing off, open **Help** and click **Update automatically**, or **Look for updates automatically** on Linux.
 
 **Can I import a GRUB theme?** Only one that was saved with VENTI Toolkit 1.0.9 or newer: open **Themes** and press **IMPORT A THEME**. Files from 1.0.8 or older and other GRUB themes cannot be imported.
 
-**I have 4.4.1. Is 1.1.2 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
+**I have 4.4.1. Is 1.2.0 newer?** Yes. The versions up to 4.4.1 were test versions, and the official releases start at 1.0.0. Your texts, colors and pictures are kept when you update.
 
 More answers: [Frequently asked questions](https://venti-web.johnpaulbio26.workers.dev/docs/faq/)
 
